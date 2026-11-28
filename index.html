@@ -1,0 +1,381 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Proyecta — Tu iPhone, en tu monitor</title>
+  <meta name="description" content="Proyecta duplica la pantalla de tu iPhone o iPad en tu PC con Windows, por Wi-Fi y con sonido. Grabá, sacá capturas y tené tu celular a la vista mientras trabajás. Gratis.">
+  <meta property="og:title" content="Proyecta — Tu iPhone, en tu monitor">
+  <meta property="og:description" content="Duplicá la pantalla de tu iPhone en Windows. Sin cables, con sonido, gratis.">
+  <meta property="og:image" content="img/proyecta.png">
+  <meta name="theme-color" content="#0a1f1a">
+  <link rel="icon" href="favicon.ico">
+  <link rel="stylesheet" href="estilos.css">
+</head>
+<body>
+  <div class="progreso" aria-hidden="true"></div>
+
+  <!-- ============ NAVEGACIÓN ============ -->
+  <header class="nav">
+    <a class="marca" href="#inicio"><img src="img/proyecta.png" alt="" width="34" height="34"><span>Proyecta</span></a>
+    <nav class="nav-links">
+      <a href="#como">Cómo funciona</a>
+      <a href="#usos">Usos</a>
+      <a href="#funciones">Funciones</a>
+      <a href="#preguntas">Preguntas</a>
+    </nav>
+    <a class="btn btn-chico" href="#descargar" data-descarga>Descargar</a>
+  </header>
+
+  <main>
+    <!-- ============ PORTADA ============ -->
+    <section class="hero" id="inicio">
+      <div class="hero-fondo" aria-hidden="true"><span></span><span></span><span></span></div>
+      <div class="hero-texto">
+        <p class="etiqueta aparece">Para Windows 10 y 11 · Gratis</p>
+        <h1 class="aparece">Tu iPhone,<br><em>en tu monitor.</em></h1>
+        <p class="bajada aparece">Proyecta muestra la pantalla de tu iPhone o iPad en la PC, por Wi-Fi y con sonido.
+          Mirá tus mensajes de un vistazo, grabá lo que pasa en el celular y mostralo en grande.</p>
+        <div class="hero-botones aparece">
+          <a class="btn" href="#descargar" data-descarga>
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v12m0 0-5-5m5 5 5-5M4 19h16" /></svg>
+            Descargar gratis
+          </a>
+          <a class="btn btn-borde" href="#como">Ver cómo funciona</a>
+        </div>
+        <p class="mini aparece">Sin cables · Sin cuentas · Sin anuncios</p>
+      </div>
+
+      <!-- Escena animada: el iPhone manda la imagen a la notebook -->
+      <div class="escena aparece" aria-label="Animación: un iPhone duplica su pantalla en una notebook">
+        <div class="notebook">
+          <div class="nb-pantalla">
+            <div class="nb-barra"><i></i><i></i><i></i><span>Proyecta — Predator</span></div>
+            <div class="nb-contenido">
+              <div class="espejo">
+                <div class="telefono telefono-chico">
+                  <div class="isla"></div>
+                  <div class="pantalla chat" data-chat></div>
+                </div>
+              </div>
+            </div>
+          </div>
+          <div class="nb-base"></div>
+        </div>
+        <div class="ondas" aria-hidden="true"><span></span><span></span><span></span></div>
+        <div class="telefono telefono-real">
+          <div class="isla"></div>
+          <div class="pantalla chat" data-chat></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ CINTA ============ -->
+    <div class="cinta" aria-hidden="true">
+      <div class="cinta-pista">
+        <span>Sin cables</span><span>Con sonido</span><span>Grabá cuando quieras</span><span>Capturas en un clic</span>
+        <span>Hasta 4 dispositivos</span><span>PIN o contraseña</span><span>Pantalla completa</span><span>Gratis</span>
+        <span>Sin cables</span><span>Con sonido</span><span>Grabá cuando quieras</span><span>Capturas en un clic</span>
+        <span>Hasta 4 dispositivos</span><span>PIN o contraseña</span><span>Pantalla completa</span><span>Gratis</span>
+      </div>
+    </div>
+
+    <!-- ============ CÓMO FUNCIONA ============ -->
+    <section class="seccion" id="como">
+      <div class="titulo-seccion aparece">
+        <p class="etiqueta">Cómo funciona</p>
+        <h2>Tres pasos. Menos de un minuto.</h2>
+      </div>
+
+      <div class="pasos">
+        <div class="pasos-texto">
+          <article class="paso" data-paso="0">
+            <span class="num">1</span>
+            <h3>Instalá Proyecta en tu PC</h3>
+            <p>Descargás, instalás y listo. Queda funcionando junto al reloj de Windows, esperando a tu iPhone.</p>
+          </article>
+          <article class="paso" data-paso="1">
+            <span class="num">2</span>
+            <h3>En el iPhone, tocá Duplicar pantalla</h3>
+            <p>Abrí el Centro de control, tocá <strong>Duplicar pantalla</strong> y elegí el nombre de tu PC.
+              Tienen que estar en el mismo Wi-Fi.</p>
+          </article>
+          <article class="paso" data-paso="2">
+            <span class="num">3</span>
+            <h3>Tu pantalla aparece en el monitor</h3>
+            <p>Con imagen y sonido. Girá el teléfono y la ventana se acomoda sola, vertical u horizontal.</p>
+          </article>
+        </div>
+
+        <div class="pasos-visual">
+          <div class="marco-clip">
+            <!-- Cada paso tiene un clip corto (videos/paso-N.mp4). Mientras no esté, se ve la animación. -->
+            <figure class="clip" data-clip="0" data-video="videos/paso-1.mp4">
+              <div class="sim sim-instalar">
+                <div class="ventana-win">
+                  <div class="vw-barra"><img src="img/proyecta.png" alt=""><span>Instalar Proyecta</span></div>
+                  <div class="vw-cuerpo">
+                    <p>Instalando Proyecta…</p>
+                    <div class="barra-carga"><i></i></div>
+                    <p class="listo">✓ Listo. Proyecta está esperando tu iPhone.</p>
+                  </div>
+                </div>
+                <div class="bandeja"><span class="reloj">10:24</span><img src="img/proyecta.png" alt=""></div>
+              </div>
+            </figure>
+            <figure class="clip" data-clip="1" data-video="videos/paso-2.mp4">
+              <div class="sim sim-centro">
+                <div class="telefono">
+                  <div class="isla"></div>
+                  <div class="pantalla centro">
+                    <div class="cc-grilla">
+                      <i></i><i></i><i></i><i></i>
+                      <b class="cc-duplicar"><svg viewBox="0 0 24 24"><rect x="3" y="5" width="13" height="10" rx="1.5"/><rect x="9" y="10" width="12" height="9" rx="1.5"/></svg>Duplicar pantalla</b>
+                      <i></i><i></i>
+                    </div>
+                    <div class="cc-lista">
+                      <p>Duplicar pantalla</p>
+                      <div class="cc-item"><svg viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="12" rx="1.5"/><path d="M8 20h8"/></svg>Predator<span class="tilde">✓</span></div>
+                      <div class="cc-item gris"><svg viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="12" rx="1.5"/><path d="M8 20h8"/></svg>Sala</div>
+                    </div>
+                    <span class="dedo"></span>
+                  </div>
+                </div>
+              </div>
+            </figure>
+            <figure class="clip" data-clip="2" data-video="videos/paso-3.mp4">
+              <div class="sim sim-conectado">
+                <div class="monitor">
+                  <div class="mon-pantalla">
+                    <div class="espejo grande">
+                      <div class="telefono telefono-chico">
+                        <div class="isla"></div>
+                        <div class="pantalla fotos"><i></i><i></i><i></i><i></i><i></i><i></i></div>
+                      </div>
+                    </div>
+                    <div class="aviso-conectado">● Conectado: iPhone</div>
+                  </div>
+                  <div class="mon-pie"></div>
+                </div>
+              </div>
+            </figure>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ USOS ============ -->
+    <section class="seccion" id="usos">
+      <div class="titulo-seccion aparece">
+        <p class="etiqueta">Para qué sirve</p>
+        <h2>Tu celular, donde lo necesitás.</h2>
+      </div>
+      <div class="usos">
+        <article class="uso aparece">
+          <div class="uso-dibujo trabajo" data-video="videos/usos-trabajo.mp4">
+            <div class="mini-monitor"><div class="planilla"><i></i><i></i><i></i><i></i></div><div class="mini-tel"><b></b><b></b><b></b></div></div>
+          </div>
+          <h3>Trabajá con el celular a la vista</h3>
+          <p>Dejá tu iPhone en una esquina del monitor con <strong>Siempre visible</strong>. Ves mensajes y notificaciones sin levantar el teléfono a cada rato.</p>
+        </article>
+        <article class="uso aparece">
+          <div class="uso-dibujo grande" data-video="videos/usos-grande.mp4">
+            <div class="tele"><div class="foto-grande"></div></div>
+          </div>
+          <h3>Fotos y videos en grande</h3>
+          <p>Mostrá las fotos del viaje o un video en la pantalla de la PC o en el televisor conectado a ella, con sonido.</p>
+        </article>
+        <article class="uso aparece">
+          <div class="uso-dibujo tutorial">
+            <div class="rec"><span></span>REC 00:08</div>
+            <div class="mini-tel solo"><b></b><b></b><b></b></div>
+          </div>
+          <h3>Tutoriales y demos de apps</h3>
+          <p>Grabá lo que pasa en el iPhone en un video MP4, con sonido. Empezá y terminá cuando quieras.</p>
+        </article>
+        <article class="uso aparece">
+          <div class="uso-dibujo clase">
+            <div class="pizarra"><div class="mini-tel solo"><b></b><b></b><b></b></div></div>
+            <div class="cabezas"><i></i><i></i><i></i><i></i></div>
+          </div>
+          <h3>Clases y presentaciones</h3>
+          <p>Proyectá una app, un juego o una presentación para todo el grupo, desde tu iPhone o iPad.</p>
+        </article>
+      </div>
+    </section>
+
+    <!-- ============ FUNCIONES: BARRA DE CONTROLES ============ -->
+    <section class="seccion" id="funciones">
+      <div class="titulo-seccion aparece">
+        <p class="etiqueta">Todo a mano</p>
+        <h2>Una barra con lo que necesitás.</h2>
+        <p class="sub">Mové el mouse sobre la proyección y aparece. Se esconde sola cuando no la usás.</p>
+      </div>
+
+      <div class="demo-barra aparece" data-demo-barra>
+        <div class="proyeccion">
+          <figure class="clip-unico" data-video="videos/barra.mp4">
+            <div class="proy-imagen">
+              <div class="proy-app"><i></i><i></i><i></i><i></i><i></i><i></i></div>
+              <div class="flash"></div>
+              <div class="rec-indicador"><span></span><b data-tiempo>00:00</b></div>
+            </div>
+          </figure>
+          <div class="barra-controles">
+            <button data-funcion="grabar" aria-label="Grabar"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="6" class="relleno"/></svg></button>
+            <button data-funcion="captura" aria-label="Captura"><svg viewBox="0 0 24 24"><rect x="3" y="7" width="18" height="13" rx="2"/><circle cx="12" cy="13.5" r="3.5"/><path d="M8 7l1.5-3h5L16 7"/></svg></button>
+            <button data-funcion="volumen" aria-label="Volumen"><svg viewBox="0 0 24 24"><path d="M4 9h4l5-4v14l-5-4H4z"/><path d="M16 9a4 4 0 0 1 0 6M18.5 6.5a8 8 0 0 1 0 11"/></svg></button>
+            <button data-funcion="fijar" aria-label="Siempre visible"><svg viewBox="0 0 24 24"><path d="M9 3h6l-1 6 4 4H6l4-4zM12 13v8"/></svg></button>
+            <button data-funcion="completa" aria-label="Pantalla completa"><svg viewBox="0 0 24 24"><path d="M4 9V4h5M20 9V4h-5M4 15v5h5M20 15v5h-5"/></svg></button>
+            <button data-funcion="desconectar" aria-label="Desconectar"><svg viewBox="0 0 24 24"><path d="M6 6l12 12M18 6 6 18"/></svg></button>
+          </div>
+        </div>
+        <ul class="funciones-lista">
+          <li data-funcion="grabar"><b>Grabar</b> Desde cualquier momento, con contador. Se guarda en MP4 con sonido.</li>
+          <li data-funcion="captura"><b>Captura</b> Una foto de la pantalla en PNG, al instante.</li>
+          <li data-funcion="volumen"><b>Volumen</b> Clic para silenciar, rueda del mouse para subir o bajar.</li>
+          <li data-funcion="fijar"><b>Siempre visible</b> La ventana queda arriba de todo mientras trabajás.</li>
+          <li data-funcion="completa"><b>Pantalla completa</b> Ideal para mostrar en grande. También con F11.</li>
+          <li data-funcion="desconectar"><b>Desconectar</b> Cortás la proyección desde la PC.</li>
+        </ul>
+      </div>
+
+      <div class="extras">
+        <div class="extra aparece">
+          <div class="extra-num"><span data-contar="4">0</span></div>
+          <h3>Dispositivos a la vez</h3>
+          <p>Hasta cuatro iPhone o iPad, cada uno en su ventana. Ideal para comparar o para clases.</p>
+        </div>
+        <div class="extra aparece">
+          <div class="pin" data-pin><i></i><i></i><i></i><i></i></div>
+          <h3>PIN o contraseña</h3>
+          <p>Elegí quién se puede conectar. El PIN se pide una sola vez por iPhone; la contraseña, siempre.</p>
+        </div>
+        <div class="extra aparece">
+          <div class="casa"><svg viewBox="0 0 48 48"><path d="M8 22 24 9l16 13v17H8z"/><path d="M16 30a11 11 0 0 1 16 0M20 34a5 5 0 0 1 8 0"/></svg></div>
+          <h3>Todo queda en tu casa</h3>
+          <p>La imagen viaja directo del iPhone a tu PC por tu Wi-Fi. No sube nada a internet y no hace falta crear cuentas.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ PRÓXIMAMENTE: CONTROL CON MOUSE ============ -->
+    <section class="seccion proximo" id="control">
+      <div class="proximo-caja">
+        <div class="proximo-texto aparece">
+          <p class="etiqueta etiqueta-dorada">Próximamente · En desarrollo</p>
+          <h2>Manejá tu iPhone con el mouse y el teclado de la PC.</h2>
+          <p>Estamos trabajando en <strong>Proyecta Control</strong>: hacé clic sobre la imagen del iPhone en tu monitor
+            y respondé mensajes escribiendo con el teclado de la computadora. Sin sacar el celular del bolsillo.</p>
+          <p class="nota">Va a funcionar con un pequeño accesorio USB que se conecta a la PC. Cuando esté listo, lo vas a ver acá.</p>
+        </div>
+        <div class="proximo-visual aparece" data-demo-control>
+          <div class="monitor monitor-chico">
+            <div class="mon-pantalla">
+              <div class="espejo">
+                <div class="telefono telefono-chico">
+                  <div class="isla"></div>
+                  <div class="pantalla chat respuesta">
+                    <div class="burbuja ellos">¿Llegás a las 8?</div>
+                    <div class="burbuja yo escribiendo"><span data-escribe></span><i class="cursor-texto"></i></div>
+                  </div>
+                </div>
+              </div>
+              <svg class="puntero" viewBox="0 0 24 24"><path d="M5 3l14 8-6 1.5L10 19z"/></svg>
+            </div>
+            <div class="mon-pie"></div>
+          </div>
+          <div class="teclado"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ PRECIO ============ -->
+    <section class="seccion" id="descargar">
+      <div class="titulo-seccion aparece">
+        <p class="etiqueta">Descargar</p>
+        <h2>Gratis. De verdad.</h2>
+        <p class="sub">Sin anuncios, sin cuentas y sin límite de tiempo.</p>
+      </div>
+      <div class="planes">
+        <div class="plan plan-principal aparece">
+          <img src="img/proyecta.png" alt="" width="72" height="72">
+          <h3>Proyecta 1.1</h3>
+          <p class="precio">Gratis</p>
+          <ul>
+            <li>Duplicación con imagen y sonido</li>
+            <li>Grabación MP4 y capturas</li>
+            <li>Hasta 4 dispositivos a la vez</li>
+            <li>PIN o contraseña</li>
+          </ul>
+          <a class="btn btn-ancho" href="#" data-descarga data-archivo>
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v12m0 0-5-5m5 5 5-5M4 19h16" /></svg>
+            Descargar para Windows
+          </a>
+          <p class="mini">Windows 10 u 11 · 64 bits · ~50 MB</p>
+        </div>
+        <div class="plan aparece">
+          <div class="corazon">♥</div>
+          <h3>¿Te sirvió?</h3>
+          <p>Proyecta es un proyecto independiente. Si te ahorra tiempo, podés apoyarlo con lo que quieras: ayuda a sumar
+            funciones nuevas como Proyecta Control.</p>
+          <ul class="lo-que-viene">
+            <li><b>Proyecta Control</b> Manejá el iPhone con mouse y teclado.</li>
+            <li><b>Versión firmada</b> Sin el aviso de Windows, con pago único.</li>
+          </ul>
+          <a class="btn btn-borde btn-ancho" href="#" data-donar>Apoyá el proyecto</a>
+        </div>
+      </div>
+      <p class="aviso-firma aparece">Al instalar, Windows puede mostrar <strong>“Editor desconocido”</strong>: es porque Proyecta todavía no tiene firma
+        digital. Descargalo solo desde esta página o desde el GitHub oficial de orionyx-dev.</p>
+    </section>
+
+    <!-- ============ PREGUNTAS ============ -->
+    <section class="seccion" id="preguntas">
+      <div class="titulo-seccion aparece">
+        <p class="etiqueta">Preguntas frecuentes</p>
+        <h2>Lo que más nos preguntan.</h2>
+      </div>
+      <div class="faq">
+        <details class="aparece"><summary>¿Qué necesito?</summary>
+          <p>Una PC con Windows 10 u 11 (64 bits) y un iPhone o iPad conectados al <strong>mismo Wi-Fi</strong>. En Windows, esa red tiene que estar como <strong>Privada</strong>.</p></details>
+        <details class="aparece"><summary>¿Puedo responder mensajes desde la PC?</summary>
+          <p>Todavía no: por ahora Proyecta muestra la pantalla, pero el iPhone se maneja desde el iPhone. Estamos desarrollando <a href="#control">Proyecta Control</a> para hacerlo con el mouse y el teclado.</p></details>
+        <details class="aparece"><summary>¿Funciona en la red de mi trabajo?</summary>
+          <p>Depende. Algunas redes de oficina bloquean la comunicación entre dispositivos y el iPhone no ve la PC. En casa o en redes chicas funciona sin problemas.</p></details>
+        <details class="aparece"><summary>¿Por qué algunas apps se ven en negro?</summary>
+          <p>Apps como Netflix o Disney+ bloquean la duplicación de pantalla para proteger su contenido. Es una decisión de esas apps, no de Proyecta.</p></details>
+        <details class="aparece"><summary>¿Dónde quedan las grabaciones?</summary>
+          <p>En la carpeta <strong>Videos\Proyecta</strong> de tu PC (podés cambiarla en Ajustes). También las ves en la sección Grabaciones de la app.</p></details>
+        <details class="aparece"><summary>¿Es seguro?</summary>
+          <p>La imagen viaja directo del iPhone a tu PC por tu red, cifrada, y no pasa por internet. Podés exigir un PIN o una contraseña para conectarse. El código es abierto: cualquiera puede revisarlo.</p></details>
+        <details class="aparece"><summary>¿Windows dice “Editor desconocido”?</summary>
+          <p>Sí, porque Proyecta todavía no tiene firma digital (un certificado pago). Es normal en programas independientes: tocá <strong>Más información → Ejecutar de todas formas</strong> o <strong>Sí</strong>. Descargalo solo de esta página.</p></details>
+      </div>
+    </section>
+
+    <!-- ============ CIERRE ============ -->
+    <section class="cierre aparece">
+      <img src="img/proyecta.png" alt="" width="88" height="88">
+      <h2>Tu iPhone, en tu monitor.<br>En menos de un minuto.</h2>
+      <a class="btn" href="#descargar" data-descarga>
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v12m0 0-5-5m5 5 5-5M4 19h16" /></svg>
+        Descargar gratis
+      </a>
+    </section>
+  </main>
+
+  <footer class="pie">
+    <div class="pie-fila">
+      <a class="marca" href="#inicio"><img src="img/proyecta.png" alt="" width="28" height="28"><span>Proyecta</span></a>
+      <p>Creado por <a href="https://github.com/orionyx-dev" target="_blank" rel="noopener">orionyx-dev</a></p>
+    </div>
+    <p class="legal">Proyecta es software libre (GPL-3.0), basado en <a href="https://github.com/FDH2/UxPlay" target="_blank" rel="noopener">UxPlay</a>
+      y <a href="https://gstreamer.freedesktop.org/" target="_blank" rel="noopener">GStreamer</a>.
+      iPhone, iPad y AirPlay son marcas de Apple Inc. Proyecta no está afiliado a Apple.</p>
+  </footer>
+
+  <script src="config.js"></script>
+  <script src="main.js"></script>
+</body>
+</html>
